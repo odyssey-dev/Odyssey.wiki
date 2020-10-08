@@ -17,8 +17,6 @@
 | CI/CD Pipeline | Github Actions |
 | Project Ticket | Github Projects |
 | Wiki | Github Wiki |
-
-
-
-
-Firebase Console
+| platform | Firebase Console |
+| Design  | Adobe XD |
+| Styles Guide | Zeroheight |
