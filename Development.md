@@ -1,4 +1,3 @@
-# Development
 
 ### Workflow
 1. Plan
