@@ -2,6 +2,8 @@
 
 ### Alpha 
 
-### Beta 
+### Closed Beta  
+
+### Open Beta  
 
 ### Release
