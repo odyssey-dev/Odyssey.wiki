@@ -20,3 +20,4 @@
 | platform | Firebase Console |
 | Design  | Adobe XD |
 | Styles Guide | Zeroheight |
+| Internet Messenger | Slack |
