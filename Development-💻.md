@@ -6,13 +6,13 @@
 4. Test 
 4. Release 
 
-### Platfroms
+### Platforms
 * PWA
 * iOS App
 * Android App
 
 ### Environments
-* Devpplemt
+* Development
 * Staging
 * Production
 
