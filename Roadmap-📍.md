@@ -10,9 +10,10 @@
 * 0.0.7 ✅
 * 0.0.8 ✅
 * 0.0.9 ✅
-* 0.0.10 - Hackathon 🎉
+* 0.0.10 - Hackathon 🎉✅
 
 ### Closed Beta  
+* 0.1.0
 
 ### Open Beta  
 
